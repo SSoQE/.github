@@ -16,6 +16,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> The school now runs as Data Science for Ecology and Biodiversity (DS4EB). The organisation profile and the shared agent instructions are maintained in [DS4EB/.github](https://github.com/DS4EB/.github). This repository stays here so that instruction links pinned to its earlier revisions keep working; make new changes in DS4EB/.github.
+
 ## 🌱 About SSoQE
 
 The Science School on Quantitative Ecology (SSoQE) is an intensive school for Master's and PhD students in ecology and related fields. It has been jointly organized by Charles University in Prague and the University of Bayreuth since 2024 and focuses on quantitative ecology, modern data analysis, reproducible research, and collaboration.
