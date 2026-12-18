@@ -11,7 +11,7 @@
 
 | **🏫 Repository information** | **🧰 Technical** | **📌 Status** |
 |:---:|:---:|:---:|
-| ![SSoQE](https://img.shields.io/badge/SSoQE-2026-155560) | ![Type](https://img.shields.io/badge/Type-Organization_Infrastructure-155560) | ![Status](https://img.shields.io/badge/Status-Active-509A8E) |
+| ![SSoQE](https://img.shields.io/badge/SSoQE-2026-155560) | ![Type](https://img.shields.io/badge/Type-Organization_Infrastructure-155560) | ![Status](https://img.shields.io/badge/Status-Moved_to_DS4EB-C2A337) |
 | ![Scope](https://img.shields.io/badge/Scope-Organization--wide-C2A337) | ![Topic](https://img.shields.io/badge/Topic-Agent_Guidance-155560) | ![Tools](https://img.shields.io/badge/Tools-Markdown_%7C_R-276DC3) |
 
 </div>
@@ -25,7 +25,7 @@ The Science School on Quantitative Ecology (SSoQE) is an intensive school for Ma
 
 SSoQE 2026 takes place from 14 to 19 September 2026 in Wallenfels, Germany. The public website is the source of truth for the current programme, participant information, and logistical details.
 
-## 🧩 Purpose of this repository
+## 🧩 Purpose of this repository (historical)
 
 This repository contains two organization-wide resources:
 
